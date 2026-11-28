@@ -180,6 +180,17 @@ Authorization: Bearer {{tokenA}}
 DELETE {{gateway}}/api/categories/{{categoryIdA}}
 Authorization: Bearer {{tokenA}}
 
+### 22. Database Pagination and Sorting Verification (Rubric 4)
+GET {{gateway}}/api/transactions/page?page=0&size=5&sortBy=transactionDate&sortDir=desc
+Authorization: Bearer {{tokenA}}
+
+### 23. Role-Based Access Control (RBAC) - Regular user blocked from admin endpoint (expected 403)
+GET {{gateway}}/api/categories/admin/all
+Authorization: Bearer {{tokenA}}
+
+### 24. OpenAPI / Swagger Documentation endpoint (Rubric 2)
+GET {{gateway}}/v3/api-docs
+
 # Manual execution order:
 # 1-7 prove health, discovery, login, and authentication failures.
 # 8-13 prove category CRUD, transaction CRUD, Feign-backed category data, and reports.

@@ -1,0 +1,8 @@
+﻿# Copy to application-local.properties on your computer.
+server.port=8083
+eureka.client.service-url.defaultZone=http://localhost:9000/eureka/
+spring.datasource.url=${SPRING_DATASOURCE_URL:jdbc:postgresql://localhost:5432/fintrack}
+spring.datasource.username=${SPRING_DATASOURCE_USERNAME:postgres}
+spring.datasource.password=${SPRING_DATASOURCE_PASSWORD}
+fintrack.internal.gateway-key=${INTERNAL_GATEWAY_KEY}
+

@@ -1,0 +1,6 @@
+﻿# Copy to application-local.properties on your computer.
+server.port=8080
+eureka.client.service-url.defaultZone=http://localhost:9000/eureka/
+fintrack.internal.gateway-key=${INTERNAL_GATEWAY_KEY}
+jwt.secret=${JWT_SECRET}
+
